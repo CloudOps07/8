@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CraveBite - Delicious fast food restaurant serving burgers, fries, pizza and more. Order online for delivery or takeaway.">
+  <title>CraveBite - Fast Food Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">CB</span>
+        <span class="logo-text">CraveBite</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#specials" class="nav-link">Specials</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-primary nav-cta">Order Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="hero-badge">Since 2020</span>
+      <h1 class="hero-title">Taste the <span class="text-accent">Crave</span></h1>
+      <p class="hero-subtitle">Fresh ingredients. Bold flavors. Served fast with a smile.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary btn-lg">View Our Menu</a>
+        <a href="#contact" class="btn btn-outline btn-lg">Contact Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Menu Items</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="15">0</span><span class="stat-plus">K+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="4.9">0</span>
+          <span class="stat-label">Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images" data-aos="fade-right">
+          <div class="about-img-main"></div>
+          <div class="about-img-secondary"></div>
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <span class="section-badge">Our Story</span>
+          <h2 class="section-title">Where Every Bite Tells a Story</h2>
+          <p class="about-desc">At CraveBite, we believe great food should be fast without sacrificing quality. Every ingredient is hand-selected, every recipe perfected, and every meal crafted with passion.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h4>Fresh Ingredients</h4>
+                <p>Sourced locally daily</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16.24 7.76A5.5 5.5 0 0012 6a5.5 5.5 0 00-4.24 1.76"/><path d="M16.24 16.24A5.5 5.5 0 0112 18a5.5 5.5 0 01-4.24-1.76"/></svg>
+              </div>
+              <div>
+                <h4>Bold Recipes</h4>
+                <p>Unique flavor combinations</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+              <div>
+                <h4>Happy Team</h4>
+                <p>Passionate staff serving you</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-badge">Our Menu</span>
+        <h2 class="section-title">Crafted to Satisfy Your Cravings</h2>
+        <p class="section-desc">From classic comfort to bold new flavors, there's something for everyone.</p>
+      </div>
+      <div class="menu-tabs" data-aos="fade-up">
+        <button class="menu-tab active" data-category="all">All</button>
+        <button class="menu-tab" data-category="burgers">Burgers</button>
+        <button class="menu-tab" data-category="pizza">Pizza</button>
+        <button class="menu-tab" data-category="sides">Sides</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <div class="menu-footer" data-aos="fade-up">
+        <a href="#contact" class="btn btn-primary">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="specials" id="specials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-badge">Limited Time</span>
+        <h2 class="section-title">Special Offers</h2>
+        <p class="section-desc">Don't miss out on these exclusive deals.</p>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card" data-aos="flip-up" data-aos-delay="0">
+          <div class="special-badge">20% OFF</div>
+          <div class="special-img special-img-1"></div>
+          <div class="special-info">
+            <h3>Mega Burger Combo</h3>
+            <p>Double patty, crispy fries & a drink</p>
+            <div class="special-price">
+              <span class="old-price">$14.99</span>
+              <span class="new-price">$11.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="special-card" data-aos="flip-up" data-aos-delay="150">
+          <div class="special-badge">BUY 1 GET 1</div>
+          <div class="special-img special-img-2"></div>
+          <div class="special-info">
+            <h3>Family Pizza Deal</h3>
+            <p>Large pizza + free second pizza</p>
+            <div class="special-price">
+              <span class="old-price">$22.99</span>
+              <span class="new-price">$22.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="special-card" data-aos="flip-up" data-aos-delay="300">
+          <div class="special-badge">FREE</div>
+          <div class="special-img special-img-3"></div>
+          <div class="special-info">
+            <h3>Lunch Express</h3>
+            <p>Free dessert with any lunch combo</p>
+            <div class="special-price">
+              <span class="old-price">$9.99</span>
+              <span class="new-price">$9.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-badge">Testimonials</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-desc">Real reviews from real food lovers.</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialSlider" data-aos="fade-up">
+        <div class="testimonial-track" id="testimonialTrack"></div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn testimonial-prev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-btn testimonial-next" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-badge">Gallery</span>
+        <h2 class="section-title">A Feast for the Eyes</h2>
+        <p class="section-desc">Take a peek at our mouth-watering creations.</p>
+      </div>
+    </div>
+    <div class="gallery-grid" id="galleryGrid" data-aos="fade-up"></div>
+    <div class="container gallery-footer">
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline">Follow us on Instagram</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="section-title">We'd Love to Hear From You</h2>
+        <p class="section-desc">Drop us a message, give us a call, or swing by!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h4>Visit Us</h4>
+            <p>123 Burger Lane, Foodie City, FC 10001</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h4>Call Us</h4>
+            <p>+1 (234) 567-890</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h4>Email Us</h4>
+            <p>hello@cravebite.com</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h4>Working Hours</h4>
+            <p>Mon - Sun: 10:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" data-aos="fade-left">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Order inquiry...">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-spinner"></span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Thank you! We'll get back to you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1!2d-73.9!3d40.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzAwLjAiTiA3M8KwNTQnMDAuMCJX!5e0!3m2!1sen!2sus!4v1"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      title="CraveBite Location"
+    ></iframe>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">CB</span>
+            <span class="logo-text">CraveBite</span>
+          </a>
+          <p>Fast food made fresh. Quality ingredients, bold flavors, served with a smile.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33 2.78 2.78 0 001.94 2C5.12 19.54 12 19.54 12 19.54s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.33 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.54 15.5 11.75 9.75 7.96"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#">Burgers</a></li>
+            <li><a href="#">Pizza</a></li>
+            <li><a href="#">Sides</a></li>
+            <li><a href="#">Drinks</a></li>
+            <li><a href="#">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive deals and new menu alerts.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CraveBite. All rights reserved. | Designed with passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
